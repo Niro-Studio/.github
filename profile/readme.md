@@ -111,7 +111,7 @@ An independent product studio in Costa Rica building web software, onchain produ
 <p>Write directly to the three of us. No account managers, no forms.</p>
 
 <p>
-  <a href="https://website-pink-seven-56.vercel.app">Website ↗</a> &nbsp;·&nbsp; <a href="mailto:hello@nirostudio.dev">hello@nirostudio.dev</a>
+  <a href="https://nirostudio.vercel.app">Website ↗</a> &nbsp;·&nbsp; <a href="mailto:hello@nirostudio.dev">hello@nirostudio.dev</a>
 </p>
 
 <p><sub>Costa Rica · Coast · Mountain · City · UTC-6</sub></p>
